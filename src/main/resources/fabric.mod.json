@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "daggermod",
+	"version": "${version}",
+	"name": "Dagger Mod",
+	"description": "Adds a powerful dagger with slash, throw, and teleport abilities.",
+	"authors": ["grxmrexper"],
+	"contact": {},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["net.grxmrexper.DaggerMod"],
+		"client": ["net.grxmrexper.DaggerModClient"]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.16.5",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
